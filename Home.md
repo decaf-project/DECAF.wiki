@@ -12,6 +12,8 @@ One of the key features of DECAF is dynamic taint analysis at the system level. 
 
 In addition to the taint analysis, DECAF provides other functionalities. DECAF provides **Virtual Machine Introspection (VMI)** functionality. VMI provides fresh system information such as the active processes and kernel modules. Furthermore, DECAF provides a binary instrumentation platform with a great level flexibility. For instance, a user can direct DECAF to run a custom code at the beginning of a particular function. In addition, DECAF provides an instruction logging platform that allows a fine-grained tracing of the events in the system.
 
-In the rest of this Wiki, we first talk about emulation. Afterwards we review QEMU architecture and design. Next, we explain how DECAF is integrated into QEMU. Note that the Wiki pages are ordered alphabetically, and not based on the design of the presented sections. 
 
+
+### How to use this wiki
+If you  just want to use DECAF for dynamic analysis please read the [HOWTO articles](./introduction). Otherwise, if you want to build on top of DECAF for your research projects, please refer to [developer manual articles](./DECAF-internals).
 
